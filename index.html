@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fff7f2">
+  <meta name="description" content="Abre esta carta de cumpleaños y descubre una felicitación y un regalo especial.">
+  <title>Una carta para ti — Feliz cumpleaños</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="experience">
+    <div class="floral-decoration floral-top" aria-hidden="true">
+      <span class="flower flower-pink">✿</span>
+      <span class="flower flower-cream">✾</span>
+      <span class="flower flower-small">❀</span>
+      <span class="leaf leaf-one"></span>
+      <span class="leaf leaf-two"></span>
+    </div>
+    <div class="floral-decoration floral-bottom" aria-hidden="true">
+      <span class="flower flower-pink">✿</span>
+      <span class="flower flower-cream">✾</span>
+      <span class="flower flower-red">✿</span>
+      <span class="leaf leaf-three"></span>
+      <span class="leaf leaf-four"></span>
+    </div>
+
+    <button id="open-letter" class="closed-letter" type="button" aria-expanded="false" aria-controls="birthday-letter">
+      <span class="letter-heading">UNA CARTA PARA</span>
+      <span class="letter-addressee">ti</span>
+      <span class="letter-envelope" aria-hidden="true">
+        <span class="letter-envelope-corner corner-left"></span>
+        <span class="letter-envelope-corner corner-right"></span>
+        <span class="wax-seal"></span>
+      </span>
+      <span class="letter-signature">con amor, <em>Alguien especial</em></span>
+      <span class="open-prompt">Abrir la carta</span>
+    </button>
+
+    <article id="birthday-letter" class="birthday-letter" aria-live="polite" hidden>
+      <div class="letter-sparkle" aria-hidden="true">✷</div>
+      <p class="letter-eyebrow">Con mucho cariño, para ti</p>
+      <h1 id="greeting-title" tabindex="-1">¡Feliz cumpleaños!</h1>
+      <div class="greeting-phrases">
+        <p>Feliz cumple, prima! Espero que hoy comas mucho pastel, recibas muchos regalos.</p>
+        <p>y que no te hagan recordar cuántos años estás cumpliendo😂🎉.</p>
+        <p class="signature">¡Te mereces todo lo malo JAJA! <span aria-hidden="true">💛</span></p>
+      </div>
+      <button id="reveal-gift" class="continue-button" type="button" aria-controls="birthday-gift">
+        Descubrir mi regalo <span aria-hidden="true">→</span>
+      </button>
+
+      <section id="birthday-gift" class="birthday-gift" aria-labelledby="gift-title" hidden>
+        <div class="gift-card">
+          <p class="gift-label">UN REGALO ESPECIAL PARA TI</p>
+          <span class="gift-illustration" aria-hidden="true">🎁</span>
+          <h2 id="gift-title" tabindex="-1">VALE POR LO QUE TU QUIERAS</h2>
+          <p class="gift-description">Canjeable para cuando nos veamos. ¡Tú eliges!</p>
+          <div class="gift-divider"><span>♡</span></div>
+          <p class="gift-footer">Con cariño y sin fecha de caducidad</p>
+        </div>
+      </section>
+    </article>
+  </main>
+
+  <div id="celebration" class="celebration" aria-hidden="true"></div>
+  <script src="script.js"></script>
+</body>
+</html>
